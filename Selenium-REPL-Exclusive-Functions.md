@@ -1,7 +1,7 @@
 ## buildDriver()
 Start a new chrome webdriver and assign ```driver``` to it. Builds with the standard options every time and returns the driver.
 ## get(url)
-Navigate to a given url with the current webdriver. Prepends ```HTTPS://``` if the scheme is left off.
+Navigate to a given url with the current webdriver or spins up a new one if ```driver``` is null or undefined. Prepends ```HTTPS://``` if the scheme is left off.
 ## loadSelectorFunctions()
 Adds the following functions to the REPL:
 ### $(selector, [startNode])
